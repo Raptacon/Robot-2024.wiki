@@ -14,6 +14,12 @@
 ### Eric: 
 > #### Last Time:
 > #### This Time:
+### Dante:
+> #### Last Time:
+> #### This Time:
+### Logan:
+> #### Last Time:
+> #### This Time:
 
 ## Mentors
 
