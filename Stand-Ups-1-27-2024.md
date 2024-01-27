@@ -26,7 +26,7 @@
 ### Chris:
 > #### Last Time: Upgraded the CANcoders, and helped with linters.
 > #### This Time: Working on state machines/break beam sensors, work on lab bot and mini bot, help dante, and Logan. If things go very very very well work on config system.
-### Jordan: Not here
+### Jordan: Late-ish
 > #### Last Time:
 > #### This Time:
 ### Rayl:
